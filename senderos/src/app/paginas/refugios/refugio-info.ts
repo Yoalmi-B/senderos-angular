@@ -1,0 +1,2 @@
+import {Component,input} from '@angular/core';import {Refugio} from '../../modelos/refugio';
+@Component({selector:'app-refugio-info',standalone:true,template:`<section class="content-panel"><h3>Servicios disponibles</h3><p>{{refugio().servicios.join(' · ')}}</p><p>Sendero relacionado: {{refugio().senderoId}}</p><p>Capacidad máxima: {{refugio().capacidad}} personas.</p></section>`})export class RefugioInfo{readonly refugio=input.required<Refugio>();}

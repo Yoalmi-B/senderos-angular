@@ -1,0 +1,2 @@
+import { TestBed } from '@angular/core/testing'; import { Opiniones } from './opiniones';
+describe('Opiniones',()=>{let service:Opiniones;beforeEach(()=>{TestBed.configureTestingModule({});service=TestBed.inject(Opiniones);});it('inicia vacío',()=>expect(service.lista()).toEqual([]));it('agrega una opinión',()=>{service.agregar({autor:'Ana',texto:'Ruta hermosa',estrellas:5});expect(service.lista()[0].autor).toBe('Ana');});});

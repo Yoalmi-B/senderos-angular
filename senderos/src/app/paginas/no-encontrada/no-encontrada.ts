@@ -1,0 +1,2 @@
+import { Component } from '@angular/core'; import { RouterLink } from '@angular/router';
+@Component({selector:'app-no-encontrada',standalone:true,imports:[RouterLink],template:`<section class="auth-card"><p class="eyebrow">404 · CAMINO NO ENCONTRADO</p><h2>Esta ruta no aparece en el mapa.</h2><p>Comprueba la dirección o vuelve al inicio para elegir otro sendero.</p><a class="btn" routerLink="/">Volver al inicio</a></section>`}) export class NoEncontrada {}

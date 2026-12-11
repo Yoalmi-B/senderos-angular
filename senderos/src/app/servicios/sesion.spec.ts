@@ -1,0 +1,2 @@
+import { TestBed } from '@angular/core/testing'; import { Sesion } from './sesion';
+describe('Sesion',()=>{let service:Sesion;beforeEach(()=>{TestBed.configureTestingModule({});service=TestBed.inject(Sesion);});it('inicia sin sesión',()=>expect(service.activa()).toBe(false));it('inicia una sesión con nombre',()=>{service.iniciar('Lucía');expect(service.activa()).toBe(true);expect(service.nombre()).toBe('Lucía');});it('cierra la sesión',()=>{service.iniciar();service.cerrar();expect(service.activa()).toBe(false);expect(service.nombre()).toBeNull();});});

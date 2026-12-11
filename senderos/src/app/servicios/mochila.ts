@@ -1,0 +1,2 @@
+import { Injectable, computed, signal } from '@angular/core';
+@Injectable({providedIn:'root'}) export class Mochila {private readonly elementos=signal<string[]>([]);readonly lista=this.elementos.asReadonly();readonly total=computed(()=>this.elementos().length);readonly peso=computed(()=>this.elementos().length*0.5);agregar(item:string):void{if(!this.elementos().includes(item))this.elementos.update(xs=>[...xs,item]);}quitar(item:string):void{this.elementos.update(xs=>xs.filter(x=>x!==item));}}
